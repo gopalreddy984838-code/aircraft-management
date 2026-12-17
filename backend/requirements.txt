@@ -6,4 +6,4 @@ openpyxl
 python-multipart
 python-dotenv
 pypdf
-cohere
+openai

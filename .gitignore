@@ -1,0 +1,85 @@
+﻿# Environment variables and secrets
+.env
+.env.*
+!.env.example
+!.env.sample
+
+# Python / FastAPI
+__pycache__/
+*.py[cod]
+*.so
+.venv/
+venv/
+env/
+ENV/
+build/
+dist/
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Python logs
+*.log
+logs/
+
+# React / Node.js
+node_modules/
+dist/
+build/
+.next/
+.nuxt/
+.output/
+.vite/
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Package manager caches
+.npm/
+.yarn/
+.pnpm-store/
+
+# IDE and editors
+.vscode/
+.idea/
+*.swp
+*.swo/
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Temporary files
+*.tmp
+*.temp
+temp/
+tmp/
+*.pid
+
+# Database files
+*.sqlite
+*.sqlite3
+*.db
+*.dump
+*.bak
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+terraform.tfvars
+terraform.tfvars.json
+
+# AWS credentials and secrets
+.aws/
+credentials
+secrets/
+*.pem
+*.key
+*.crt
